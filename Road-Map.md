@@ -12,6 +12,8 @@ This function needs to be independent or optional as there may be old functions 
 
 ## Steps
 
+### config file
+
 - [x] List in a metadata file during inflate (yaml ?):
     - This lists outputs of the flat file
     - This lists scripts that should not be cleaned because manually added
@@ -27,14 +29,14 @@ dont_clean:
   vignette: Userguide.Rmd
 ```
 
-=> The migration process from previous {fusen} and keep some files
+### The migration process from previous {fusen} and keep some files
 
 - [x] Detect all R, tests, vignettes files
 - [x] Detect files linked to a flat_file to register to "config_fusen.yaml"
 - [x] Allow some "keep" files, not created with the fusen process
 - [x] Allow to register everything before starting the cleaning process, assuming all files are legitimate:
 
-=> The `inflate()` function:
+### The `inflate()` function:
 
 - [x] updates the part dedicated to the corresponding flat file with all files created. 
 
@@ -42,7 +44,7 @@ dont_clean:
 - [ ] Inflate could also run the complete clean ? Maybe not now. Wait for the functions to be extensively tested
 
 
-=> The clean function:
+### The clean function:
 
 - [ ] verify if flat files still exist
 - [ ] verify if all listed files still exist
@@ -63,7 +65,6 @@ dont_clean:
 - [ ] Change the path of this file in the config file
 - [ ] Clean the "do not edit by hand" => "Originally created from dev/dev_history/flat_..."
 - [ ] Add "do not edit by hand" and "do not inflate" in the flat file, and comment the complete "inflate" chunk.
-
 
 
 ## Inflate all
