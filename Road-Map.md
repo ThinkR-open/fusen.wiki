@@ -53,6 +53,8 @@ dont_clean:
 
 => There is no need to verify if functions are still there or not, because everything happens at the scale of the filename
 
+- [ ] Detect duplicate function names in R files however, just in case
+
 ## Allow to deprecate a flat_file:
 
 => `deprecate_flat_file()`
