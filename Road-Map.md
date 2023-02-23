@@ -1,4 +1,6 @@
-# v0.5 - https://github.com/ThinkR-open/fusen/milestone/2
+# v0.5
+
+=> https://github.com/ThinkR-open/fusen/milestone/2
 
 ## Context 
 
