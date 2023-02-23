@@ -58,7 +58,8 @@ dont_clean:
 
 - [x] updates the part dedicated to the corresponding flat file with all files created. 
 
-- [ ] List filenames (from this specific flat file) that are removed during this update, verify if they still exists, and proposes to delete them
+- [ ] List filenames (from this specific flat file) that are removed during this update, verify if they still exists
+- [ ] Inflate proposes to delete the obsolete files detected
 - [ ] Inflate could also run the complete clean ? Maybe not now. Wait for the functions to be extensively tested
 
 
