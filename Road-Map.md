@@ -38,14 +38,6 @@ dont_clean:
 - [x] Allow some "keep" files, not created with the fusen process
 - [x] Allow to register everything before starting the cleaning process, assuming all files are legitimate:
 
-### The `inflate()` function:
-
-- [x] updates the part dedicated to the corresponding flat file with all files created. 
-
-- [ ] List filenames (from this specific flat file) that are removed during this update, verify if they still exists, and proposes to delete them
-- [ ] Inflate could also run the complete clean ? Maybe not now. Wait for the functions to be extensively tested
-
-
 ### The clean function:
 
 => `clean_obsolete_files()`
@@ -59,7 +51,16 @@ dont_clean:
 
 => There is no need to verify if functions are still there or not, because everything happens at the scale of the filename
 
-- [ ] Detect duplicate function names in R files however, just in case
+- [ ] Detect duplicate function names in R files however, just in case. `detect_duplicated_functions()`
+
+
+### The `inflate()` function:
+
+- [x] updates the part dedicated to the corresponding flat file with all files created. 
+
+- [ ] List filenames (from this specific flat file) that are removed during this update, verify if they still exists, and proposes to delete them
+- [ ] Inflate could also run the complete clean ? Maybe not now. Wait for the functions to be extensively tested
+
 
 ## Allow to deprecate a flat_file:
 
