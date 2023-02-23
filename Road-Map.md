@@ -46,6 +46,8 @@ dont_clean:
 
 ### The clean function:
 
+=> `clean_obsolete_files()`
+
 - [ ] verify if flat files still exist
 - [ ] verify if all listed files still exist
 - [ ] lists all files that will be cleaned and ask
