@@ -40,7 +40,7 @@ dont_clean:
 
 ### The clean function:
 
-=> `clean_obsolete_files()`
+=> `clean_obsolete_files()` issue [#24](https://github.com/ThinkR-open/fusen/issues/24)
 
 - [ ] verify if flat files still exist
 - [ ] verify if all listed files still exist
