@@ -75,8 +75,11 @@ dont_clean:
 
 ## Inflate all
 
+Issues to be solved: 
+* issue #191
+* issue #96
 
-- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory
+- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory 
     - [ ] Allow the inflate option to be listed in the YAML of the flat file
     - [ ] Make sure it is consistent with the ones in the `dev-inflate` chunk
 - [ ] Store inflate options so that if I run directly `fusen::inflate()` in the console, it is correctly inflated
