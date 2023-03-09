@@ -76,8 +76,8 @@ dont_clean:
 ## Inflate all
 
 Issues to be solved: 
-* issue #191
-* issue #96
+* issue [191](https://github.com/ThinkR-open/fusen/issues/191)
+* issue [96](https://github.com/ThinkR-open/fusen/issues/96)
 
 - [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory 
     - [ ] Allow the inflate option to be listed in the YAML of the flat file
