@@ -61,6 +61,7 @@ dont_clean:
 - [ ] List filenames (from this specific flat file) that are removed during this update, verify if they still exists
 - [ ] Inflate proposes to delete the obsolete files detected
 - [ ] Inflate could also run the complete clean ? Maybe not now. Wait for the functions to be extensively tested
+- [ ] Store inflate options in the flat file header so that if I run directly `fusen::inflate()` in the console, it is correctly inflated
 
 
 ## Allow to deprecate a flat_file:
@@ -93,7 +94,6 @@ dont_clean:
 * We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the flat files listed in this config file
 - Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
 - See how to deal with this step in the future, to remove this pre-requisite
-https://github.com/ThinkR-open/fusen/issues/96
 - Related issue : issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
 
@@ -101,7 +101,7 @@ https://github.com/ThinkR-open/fusen/issues/96
 ~~- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory~~
 ~~- [ ] Allow the inflate option to be listed in the YAML of the flat file~~
 ~~- [ ] Make sure it is consistent with the ones in the `dev-inflate` chunk~~
-- [ ] Store inflate options so that if I run directly `fusen::inflate()` in the console, it is correctly inflated
+
 - [ ] Inform if previous {fusen} version inflated is not the same as current: Probably need to re-inflate all files for version <= 0.4.1
     - [x] Add fusen Version in DESCRIPTION when inflating
 - [ ] Register inflate parameters, so that we can inflate all  
