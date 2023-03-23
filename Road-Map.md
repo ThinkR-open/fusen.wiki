@@ -82,6 +82,8 @@ dont_clean:
 - [ ] Change `fusen::df_to_config()`, which generates `config_fusen.yml` to take into account the inflate parameters
 - [ ] Modify the unit tests accordingly
 
+Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
+
 ### Step 2 
 
 * `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
