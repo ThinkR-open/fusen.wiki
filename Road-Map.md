@@ -75,13 +75,32 @@ dont_clean:
 
 ## Inflate all
 
-Issues to be solved: 
-* issue [191](https://github.com/ThinkR-open/fusen/issues/191)
-* issue [96](https://github.com/ThinkR-open/fusen/issues/96)
+### Step 1
 
-- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory 
-    - [ ] Allow the inflate option to be listed in the YAML of the flat file
-    - [ ] Make sure it is consistent with the ones in the `dev-inflate` chunk
+* Adapt `config_fusen.yml` to deal with `fusen::inflate()` parameters
+- [ ] Change `fusen::df_to_config()`, which generates `config_fusen.yml` to take into account the inflate parameters
+- [ ] Modify the unit tests accordingly
+
+### Step 2 
+
+* `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
+- See how `fusen::inflate()` already writes into `config_fusen.yml`
+- Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
+ 
+
+### Step 3
+
+* We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the flat files listed in this config file
+- Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
+- See how to deal with this step in the future, to remove this pre-requisite
+https://github.com/ThinkR-open/fusen/issues/96
+- Related issue : issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
+
+
+---
+~~- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory~~
+~~- [ ] Allow the inflate option to be listed in the YAML of the flat file~~
+~~- [ ] Make sure it is consistent with the ones in the `dev-inflate` chunk~~
 - [ ] Store inflate options so that if I run directly `fusen::inflate()` in the console, it is correctly inflated
 - [ ] Inform if previous {fusen} version inflated is not the same as current: Probably need to re-inflate all files for version <= 0.4.1
     - [x] Add fusen Version in DESCRIPTION when inflating
