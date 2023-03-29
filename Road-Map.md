@@ -84,12 +84,30 @@ dont_clean:
 
 Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 
+Work remaining to be done:
+
+:white_check_mark:  Fonctions are working
+
+:warning: Unit tests to clean / reorganize according to PR #195. Documentation to update
+
+:hourglass_flowing_sand: Time needed : 0.5 day
+
+
 ### Step 2 
 
 * `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
 - See how `fusen::inflate()` already writes into `config_fusen.yml`
 - Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
  
+Work remaining to be done:
+
+:white_check_mark:  Fonctions are working
+
+:warning: Unit tests to clean / reorganize according to PR #195. Documentation to update
+
+:hourglass_flowing_sand: Time needed : 0.5 day
+
+
 
 ### Step 3
 
@@ -97,6 +115,15 @@ Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 - Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
 - See how to deal with this step in the future, to remove this pre-requisite
 - Related issue : issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
+
+Work remaining to be done:
+
+- code
+- doc, tests
+- documentation with dev choices explained
+
+:hourglass_flowing_sand: Time needed : 0.5 day
+
 
 
 ---
