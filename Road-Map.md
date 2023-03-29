@@ -111,7 +111,7 @@ Work remaining to be done:
 
 ### Step 3
 
-* We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the flat files listed in this config file
+* We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the "active" flat files listed in this config file
 - Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
 - See how to deal with this step in the future, to remove this pre-requisite
 - Related issue : issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
