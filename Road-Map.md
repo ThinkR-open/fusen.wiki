@@ -122,7 +122,7 @@ Work remaining to be done:
 - doc, tests
 - documentation with dev choices explained
 
-:hourglass_flowing_sand: Time needed : 0.5 day
+:hourglass_flowing_sand: Time needed : 1.5 day
 
 
 
