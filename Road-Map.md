@@ -93,6 +93,18 @@ Work remaining to be done:
 :hourglass_flowing_sand: Time needed : 0.5 day
 
 
+To be done in next dedicated time:
+
+* show an example of how can I can use  df_to_config() with a list of inflate_parameters
+* add a specific test for it
+* add documentation if appropriated
+
+* show an example of how can I can use  update_one_group_yaml() with a list of inflate_parameters
+* add a specific test for it
+* add documentation if appropriated
+
+* reply to statnmap comments : https://github.com/ThinkR-open/fusen/pull/195
+
 ### Step 2 
 
 * `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
@@ -109,7 +121,10 @@ Work remaining to be done:
 
 :hourglass_flowing_sand: Time needed : 0.5 day
 
+To be done in next dedicated time:
 
+* add a specific test for how inflate parameters are put into config_fusen.yaml
+* add documentation if appropriated
 
 ### Step 3
 
