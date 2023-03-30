@@ -125,6 +125,12 @@ Work remaining to be done:
 :hourglass_flowing_sand: Time needed : 1.5 day
 
 
+Closed issues:
+
+https://github.com/ThinkR-open/fusen/issues/192 
+
+In this issue, I tried to parse the content of the `inflate` chunk. We changed the way we want to reach our goal to have an `inflate_all`, but it could still be useful in a transition phase.
+
 
 ---
 ~~- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory~~
