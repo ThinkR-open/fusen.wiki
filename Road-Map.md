@@ -98,6 +98,8 @@ Work remaining to be done:
 * `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
 - See how `fusen::inflate()` already writes into `config_fusen.yml`
 - Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
+
+Issue [#196](https://github.com/ThinkR-open/fusen/issues/196)
  
 Work remaining to be done:
 
