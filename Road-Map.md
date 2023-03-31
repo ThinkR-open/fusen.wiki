@@ -135,6 +135,14 @@ To be done in next dedicated time:
 - See how to deal with this step in the future, to remove this pre-requisite
 - Related issue : issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
+Steps to include in the issue to write:
+
+- read all inflate-specific params in  `config_fusen.yml` -> write a dedicated function which returns a list of inflate_parameters ?
+- write a message to warn the user that file1.Rmd, file2.Rmd ... will be inflated. Warn the user that if some files are missing in the list, it must inflate individually those files
+- make inflate() calls in loop based on what will have been constructed in the first step
+- doc, tests
+- work on a dedicated vignette ?
+
 Work remaining to be done:
 
 - code
