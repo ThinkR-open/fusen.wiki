@@ -99,9 +99,11 @@ To be done in next dedicated time:
 * add a specific test for it
 * add documentation if appropriated
 
+
 * show an example of how can I can use  update_one_group_yaml() with a list of inflate_parameters
 * add a specific test for it
 * add documentation if appropriated
+
 
 * reply to statnmap comments : https://github.com/ThinkR-open/fusen/pull/195
 
