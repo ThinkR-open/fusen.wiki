@@ -133,15 +133,10 @@ To be done in next dedicated time:
 * We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the "active" flat files listed in this config file
 - Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
 - See how to deal with this step in the future, to remove this pre-requisite
-- Related issue : issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
-Steps to include in the issue to write:
+See issue [#96](https://github.com/ThinkR-open/fusen/issues/96).
 
-- read all inflate-specific params in  `config_fusen.yml` -> write a dedicated function which returns a list of inflate_parameters ?
-- write a message to warn the user that file1.Rmd, file2.Rmd ... will be inflated. Warn the user that if some files are missing in the list, it must inflate individually those files
-- make inflate() calls in loop based on what will have been constructed in the first step
-- doc, tests
-- work on a dedicated vignette ?
+A sub-issue is needed based on the reading of the config_fusen.yml inflate-related parameters.
 
 Work remaining to be done:
 
