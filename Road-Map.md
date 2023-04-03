@@ -138,6 +138,20 @@ See issue [#96](https://github.com/ThinkR-open/fusen/issues/96).
 
 A sub-issue is needed based on the reading of the config_fusen.yml inflate-related parameters.
 
+e.g as dev I want a function to be able to read the inflate parameters present in the config_fusen.yml
+
+-> returns a named list which will be used in the next step of the inflate_all function
+
+
+inflate_all
+
+-> take as input the list created previously
+-> uses a base R equivalent of purrr::walk to inflate each file (see https://purrr.tidyverse.org/articles/base.html)
+-> warns the user if the list is empty
+-> tells the user the list of flat files which will be inflated --> sub issue
+-> tells the user if there are flat files in the dev/ folder which are not listed in the config file   --> sub issue
+
+
 Work remaining to be done:
 
 - code
