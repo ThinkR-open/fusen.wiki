@@ -138,11 +138,9 @@ See issue [#96](https://github.com/ThinkR-open/fusen/issues/96).
 
 A sub-issue is needed based on the reading of the config_fusen.yml inflate-related parameters.
 
-e.g as dev I want a function to be able to read the inflate parameters present in the config_fusen.yml
-
--> returns a named list which will be used in the next step of the inflate_all function
-
 done here : https://github.com/ThinkR-open/fusen/issues/198
+
+-> `read_inflate_params()` returns a named list which will be used in the next step of the inflate_all function
 
 
 inflate_all
@@ -152,6 +150,40 @@ inflate_all
 * warns the user if the list is empty --> if no parameters have been listed, should we used the default parameters ? and let the user know ? something which will probably depend on whether the session is interactive or not
 * tells the user the list of flat files which will be inflated --> sub issue
 * tells the user if there are flat files in the dev/ folder which are not listed in the config file   --> sub issue
+
+The function should be something like this:
+
+`inflate_all(config_fusen_yaml = ...., default_parameters_if_missing = c("yes", "no", "ask")`
+
+* `default_parameters_if_missing = "yes"` : if a flat file has no inflate parameters, it is inflated with `inflate()` default parameters
+* `default_parameters_if_missing = "no"` : if a flat file has no inflate parameters, it is ignored and the user is warned
+* `default_parameters_if_missing = "ask"` : for each flat file with no inflate parameters, there is a prompt asking the user what must be done
+
+Issues to create:
+
+- `inflate_all()`, with no option  `default_parameters_if_missing` at first (we will mimic `default_parameters_if_missing = "no"`)
+- adding the option `default_parameters_if_missing`
+
+Tests to be made : 
+
+- inflate_all() when no config_fusen.yml exists -> error
+
+- start from a clean package created with {fusen}
+  + create a flat_file
+  + inflate them individually -> config_fusen.yml contains the inflate parameters
+  + add a new function in the flat file
+  + run inflate_all 
+  + check whether the new function exists in config_fusen.yml, R/, tests/ and man/
+
+- let's mimic a config_fusen.yml with inflate params for some flat files and missing param for others
+  + create a directory in `tests-templates`, with 2 flat files and a config_fusen.yml which looks like `system.file("tests-templates/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
+  + we are good to test the different values of default_parameters_if_missing
+  + create a new package with {fusen} in a temp dir, copy the 2 flats files and the `config_fusen.yml` in the dev/ directory
+  + if default_parameters_if_missing = "yes", we must find the functions of all the flat files in config_fusen.yml, R/, tests/ and man/, with default values for inflate() for the flat file which was not listed in config_fusen.yml
+  + if default_parameters = "no", we must find the functions of only the flat file for which inflate parameters where stated in config_fusen.yml, R/, tests/ and man/
+  + if default_parameters = "ask" -> not sure how to test that, except if we are in interactive mode ?
+
+
 
 Work remaining to be done:
 
