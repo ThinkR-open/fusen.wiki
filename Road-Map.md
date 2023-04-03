@@ -142,6 +142,8 @@ e.g as dev I want a function to be able to read the inflate parameters present i
 
 -> returns a named list which will be used in the next step of the inflate_all function
 
+done here : https://github.com/ThinkR-open/fusen/issues/198
+
 
 inflate_all
 
@@ -150,7 +152,6 @@ inflate_all
 * warns the user if the list is empty --> if no parameters have been listed, should we used the default parameters ? and let the user know ? something which will probably depend on whether the session is interactive or not
 * tells the user the list of flat files which will be inflated --> sub issue
 * tells the user if there are flat files in the dev/ folder which are not listed in the config file   --> sub issue
-
 
 Work remaining to be done:
 
