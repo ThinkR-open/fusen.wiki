@@ -145,19 +145,20 @@ done here : https://github.com/ThinkR-open/fusen/issues/198
 
 `inflate_all()`
 
-* take as input the list created previously with `read_inflate_params()`
-* uses a base R equivalent of `purrr::walk` to inflate each file (see https://purrr.tidyverse.org/articles/base.html)
-* warns the user if the list is empty --> if no parameters have been listed, should we used the default parameters ? and let the user know ? something which will probably depend on whether the session is interactive or not
-* tells the user the list of flat files which will be inflated --> sub issue
-* tells the user if there are flat files in the dev/ folder which are not listed in the config file   --> sub issue
+- take as input the list created previously with `read_inflate_params()`
+- uses a base R equivalent of `purrr::walk` to inflate each file (see https://purrr.tidyverse.org/articles/base.html)
+- for a given flat file it will look like : `do.call(fusen::inflate(), my_list_of_parameters)`
+- warns the user if the list is empty --> if no parameters have been listed, should we used the default parameters ? and let the user know ? something which will probably depend on whether the session is interactive or not
+- tells the user the list of flat files which will be inflated --> sub issue
+ tells the user if there are flat files in the dev/ folder which are not listed in the config file   --> sub issue
 
 The function should be something like this:
 
 `inflate_all(config_fusen_yaml = ...., default_parameters_if_missing = c("yes", "no", "ask"))`
 
-* `default_parameters_if_missing = "yes"` : if a flat file has no inflate parameters, it is inflated with `inflate()` default parameters
-* `default_parameters_if_missing = "no"` : if a flat file has no inflate parameters, it is ignored and the user is warned
-* `default_parameters_if_missing = "ask"` : for each flat file with no inflate parameters, there is a prompt asking the user what must be done
+- `default_parameters_if_missing = "yes"` : if a flat file has no inflate parameters, it is inflated with `inflate()` default parameters
+- `default_parameters_if_missing = "no"` : if a flat file has no inflate parameters, it is ignored and the user is warned
+- `default_parameters_if_missing = "ask"` : for each flat file with no inflate parameters, there is a prompt asking the user what must be done
 
 Issues to create:
 
