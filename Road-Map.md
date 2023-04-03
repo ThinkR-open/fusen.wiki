@@ -176,7 +176,7 @@ Tests to be made :
   + check whether the new function exists in config_fusen.yml, R/, tests/ and man/
 
 - let's mimic a config_fusen.yml with inflate params for some flat files and missing param for others
-  + create a directory in `tests-templates`, with 2 flat files and a config_fusen.yml which looks like `system.file("tests-templates/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
+  + create a directory in `tests-templates`, with 2 flat files and a config_fusen.yml which looks like `system.file("inflate_all/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
   + we are good to test the different values of default_parameters_if_missing
   + create a new package with {fusen} in a temp dir, copy the 2 flats files and the `config_fusen.yml` in the dev/ directory
   + if default_parameters_if_missing = "yes", after `inflate_all()` we must find the functions of all the flat files in config_fusen.yml, R/, tests/ and man/, with default values for inflate() for the flat file which was not listed in config_fusen.yml
