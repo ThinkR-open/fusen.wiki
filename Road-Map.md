@@ -172,9 +172,9 @@ Tests to be made :
   + check whether the new function exists in config_fusen.yml, R/, tests/ and man/
 
 - start from a clean package created with {fusen}
- + create 2 flat files in a dev/ folder
- + used a predefined config_fusen.yml which looks like `system.file("inflate_all/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
- + after `inflate_all()` we must find the functions of only the flat file for which inflate parameters where stated in config_fusen.yml, in R/, tests/ and vignettes/
+   + create 2 flat files in a dev/ folder
+   + used a predefined config_fusen.yml which looks like `system.file("inflate_all/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
+   + after `inflate_all()` we must find the functions of only the flat file for which inflate parameters where stated in config_fusen.yml, in R/, tests/ and vignettes/
 
 - check if we can account for vignette_name = c("name" = "index") format
 
