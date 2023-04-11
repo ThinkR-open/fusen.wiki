@@ -83,7 +83,7 @@ dont_clean:
 - [ ] Add "do not edit by hand" and "do not inflate" in the flat file, and comment the complete "inflate" chunk.
 
 
-## Inflate all
+## 🟣 Inflate all
 
 ### ✅ Step 1
 
