@@ -1,3 +1,12 @@
+# Emoji Legend
+
+* ✅ Done
+* ⚠️ We faced a problem, and took more time than estimated
+* ⏳ Number of days estimated for a section
+* 🟣 We are on it at the moment
+* 🔴 You decided that we will not realise it
+* ⏸️ You decided it is not mandatory, but nice if we have time
+
 # v0.5
 
 => https://github.com/ThinkR-open/fusen/milestone/2
@@ -14,7 +23,7 @@ This function needs to be independent or optional as there may be old functions 
 
 ## Steps
 
-### config file
+### ✅ config file
 
 - [x] List in a metadata file during inflate (yaml ?):
     - This lists outputs of the flat file
@@ -31,7 +40,7 @@ dont_clean:
   vignette: Userguide.Rmd
 ```
 
-### The migration process from previous {fusen} and keep some files
+### ✅ The migration process from previous {fusen} and keep some files
 
 - [x] Detect all R, tests, vignettes files
 - [x] Detect files linked to a flat_file to register to "config_fusen.yaml"
@@ -76,11 +85,11 @@ dont_clean:
 
 ## Inflate all
 
-### Step 1
+### ✅ Step 1
 
 * Adapt `config_fusen.yml` to deal with `fusen::inflate()` parameters
-- [ ] Change `fusen::df_to_config()`, which generates `config_fusen.yml` to take into account the inflate parameters
-- [ ] Modify the unit tests accordingly
+- [x] Change `fusen::df_to_config()`, which generates `config_fusen.yml` to take into account the inflate parameters
+- [x] Modify the unit tests accordingly
 
 Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 
@@ -107,7 +116,7 @@ To be done in next dedicated time:
 
 * reply to statnmap comments : https://github.com/ThinkR-open/fusen/pull/195
 
-### Step 2 
+### 🟣 Step 2 
 
 * `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
 - See how `fusen::inflate()` already writes into `config_fusen.yml`
@@ -128,7 +137,7 @@ To be done in next dedicated time:
 * add a specific test for how inflate parameters are put into config_fusen.yaml
 * add documentation if appropriated
 
-### Step 3
+### 🟣 Step 3
 
 * We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the "active" flat files listed in this config file
 - Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
