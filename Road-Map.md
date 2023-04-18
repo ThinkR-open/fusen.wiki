@@ -85,57 +85,40 @@ dont_clean:
 
 ## 🟣 Inflate all
 
-### ✅ Step 1
+The issues needed to reach this goal are gathered in a dedicated milestone :
+https://github.com/ThinkR-open/fusen/milestone/3
 
-* Adapt `config_fusen.yml` to deal with `fusen::inflate()` parameters
+The objective is to build an `inflate_all()` function, able to inflate every flat file present in a package created with {fusen}.
+
+### 🟣 Step 1
+
+* Modify `config_fusen.yml` to be able to store `fusen::inflate()` parameters
+
+`config_fusen.yml` currently stores some informations, for instance a list of the .R files, unit tests files and vignettes associated to each flat file. This is done through `fusen::df_to_config()`.
+This function must be modified to be able to store `fusen::inflate()` parameters in `config_fusen.yml`
+
 - [x] Change `fusen::df_to_config()`, which generates `config_fusen.yml` to take into account the inflate parameters
 - [x] Modify the unit tests accordingly
 
+#### Issues
 Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 
-Work remaining to be done:
+#### Work remaining to be done:
 
-:white_check_mark:  Fonctions are working
-
-:warning: Unit tests to clean / reorganize according to PR #195. Documentation to update
-
-:hourglass_flowing_sand: Time needed : 0.5 day
-
-
-To be done in next dedicated time:
-
-* show an example of how can I can use  df_to_config() with a list of inflate_parameters
-* add a specific test for it
-* add documentation if appropriated
-
-
-* show an example of how can I can use  update_one_group_yaml() with a list of inflate_parameters
-* add a specific test for it
-* add documentation if appropriated
-
-
-* reply to statnmap comments : https://github.com/ThinkR-open/fusen/pull/195
+Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
 
 ### 🟣 Step 2 
 
-* `fusen::inflate()` should be able to write its parameters into `config_fusen.yml` through `fusen::df_to_config()`
-- See how `fusen::inflate()` already writes into `config_fusen.yml`
-- Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
+Within a call to `fusen::inflate()` there is a call to `fusen::df_to_config()`. We want the parameters of the `fusen::inflate()` call to be used by `fusen::df_to_config()` in order to write them in `config_fusen.yml`
 
+#### Issues
 Issue [#196](https://github.com/ThinkR-open/fusen/issues/196)
- 
-Work remaining to be done:
 
-:white_check_mark:  Fonctions are working
+Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
 
-:warning: Unit tests to clean / reorganize according to PR #195. Documentation to update
+#### Work remaining to be done:
 
-:hourglass_flowing_sand: Time needed : 0.5 day
-
-To be done in next dedicated time:
-
-* add a specific test for how inflate parameters are put into config_fusen.yaml
-* add documentation if appropriated
+Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
 
 ### 🟣 Step 3
 
