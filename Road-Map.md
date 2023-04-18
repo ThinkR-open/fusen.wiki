@@ -90,15 +90,17 @@ https://github.com/ThinkR-open/fusen/milestone/3
 
 The objective is to build an `inflate_all()` function, able to inflate every flat file present in a package created with {fusen}.
 
+Pre-requisite for this feature : having inflated each flat file individually, hence the `config_fusen.yml` will contain the inflate parameters
+
+See how to deal with this step in the future, to remove this pre-requisite
+
 ### 🟣 Step 1
 
-* Modify `config_fusen.yml` to be able to store `fusen::inflate()` parameters
+Modify `config_fusen.yml` to be able to store `fusen::inflate()` parameters
 
 `config_fusen.yml` currently stores some informations, for instance a list of the .R files, unit tests files and vignettes associated to each flat file. This is done through `fusen::df_to_config()`.
 This function must be modified to be able to store `fusen::inflate()` parameters in `config_fusen.yml`
 
-- [x] Change `fusen::df_to_config()`, which generates `config_fusen.yml` to take into account the inflate parameters
-- [x] Modify the unit tests accordingly
 
 #### Issues
 Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
@@ -106,6 +108,7 @@ Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 #### Work remaining to be done:
 
 Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
+⏳ Time needed : 1h
 
 ### 🟣 Step 2 
 
@@ -119,27 +122,48 @@ Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
 #### Work remaining to be done:
 
 Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
+⏳ Time needed : 1h
 
 ### 🟣 Step 3
 
-* We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the "active" flat files listed in this config file
-- Pre-requisite for this step : having inflated each flat file individually, hence the `config_fusen.yml` contains the inflate parameters
-- See how to deal with this step in the future, to remove this pre-requisite
+We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the "active" flat files listed in this config file.
 
-See issue [#96](https://github.com/ThinkR-open/fusen/issues/96).
+The function `read_inflate_params()` is created.
 
-A sub-issue is needed based on the reading of the config_fusen.yml inflate-related parameters.
+#### Issues
+Issue [#198](https://github.com/ThinkR-open/fusen/issues/198)
 
-done here : https://github.com/ThinkR-open/fusen/issues/198
+#### Work remaining to be done:
 
--> `read_inflate_params()` returns a named list which will be used in the next step of the inflate_all function
+Validation of PR #199 by @statnmap : https://github.com/ThinkR-open/fusen/pull/199
+⏳ Time needed : 1h
 
 
-`inflate_all()`
+### 🟣 Step 4
 
-See issue [#96](https://github.com/ThinkR-open/fusen/issues/96), for the 1st version of the `inflate_all()` function.
+Inflate all the flat files listed in `config_fusen.yaml` and for which inflate-related parameters were specified.
+We need to use the function `read_inflate_params()`
 
-The final function should be something like this:
+#### Issues
+Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
+
+#### Work remaining to be done:
+
+100% of the issue #96.
+⏳ Time needed : 1.5 days
+
+### 🟣 Step 5
+
+The user should be able to choose what should be done for flat files for which inflate parameters were not stored in `config_fusen.yml`.
+This use case is these of a user already having a package created with {fusen}, an existing `config_fusen.yml`, having installed the new version of {fusen} and wanting to inflate all its flat files.
+
+We want to add an option `default_parameters_if_missing` to the function `inflate_all()`.
+
+#### Issues
+
+A dedicated issue should be created.
+
+__**[feat] As a fusen user, I want to be able to be able to inflate a flat file with inflate_all(), even if no inflate-related parameters are specified for this file in config_fusen.yml**__
 
 `inflate_all(config_fusen_yaml = ...., default_parameters_if_missing = c("yes", "no", "ask"))`
 
@@ -147,35 +171,7 @@ The final function should be something like this:
 - `default_parameters_if_missing = "no"` : if a flat file has no inflate parameters, it is ignored and the user is warned
 - `default_parameters_if_missing = "ask"` : for each flat file with no inflate parameters, there is a prompt asking the user what must be done
 
-Issues to create:
-
-- `inflate_all()`, with no option  `default_parameters_if_missing` at first (we will mimic `default_parameters_if_missing = "no"`) ->  issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
-- adding the option `default_parameters_if_missing`
-
-Tests to be made : 
-
-- `inflate_all()` when no config_fusen.yml exists -> error
-
-- start from a clean package created with {fusen}
-  + create a flat file
-  + inflate it individually -> config_fusen.yml contains the inflate parameters
-  + add a new function in the flat file
-  + run inflate_all 
-  + check whether the new function exists in config_fusen.yml, R/, tests/ and man/
-
-- start from a clean package created with {fusen}
-   + create 2 flat files in a dev/ folder
-   + used a predefined config_fusen.yml which looks like `system.file("inflate_all/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
-   + after `inflate_all()` we must find the functions of only the flat file for which inflate parameters where stated in config_fusen.yml, in R/, tests/ and vignettes/
-
-- check if we can account for vignette_name = c("name" = "index") format
-
-- check the behaviour of `inflate_all()` when the following situation occurs : "I foresee a problem in using the "basename" of the pkg when we will want to run inflate_all(), depending on from where we run it, but I am sure we will detect it when we will really implement it... I guess, this PKG parameter may not be stored, and the user will have to define it in function inflate_all by themselves"
-
-
-
-Tests when the option `default_parameters_if_missing` will be available : 
-
+Tests 
 
 - start from a clean package created with {fusen}
  + create 2 flat files in a dev/ folder
@@ -184,14 +180,13 @@ Tests when the option `default_parameters_if_missing` will be available :
   + if default_parameters = "no", after `inflate_all()` we must find the functions of only the flat file for which inflate parameters where stated in config_fusen.yml, R/, tests/ and man/
   + if default_parameters = "ask" -> not sure how to test that, except if we are in interactive mode ?
 
+#### Work remaining to be done:
 
-Work remaining to be done:
+- Creating the issue.
 
-- code
-- doc, tests
-- documentation with dev choices explained
+- Completing the issue.
 
-:hourglass_flowing_sand: Time needed : 1.5 day
+⏳ Time needed : 1 day
 
 
 Closed issues:
