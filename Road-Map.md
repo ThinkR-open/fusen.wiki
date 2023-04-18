@@ -189,7 +189,7 @@ Tests
 ⏳ Time needed : 1 day
 
 
-Closed issues:
+🔴 Closed issues:
 
 https://github.com/ThinkR-open/fusen/issues/192 
 
