@@ -105,11 +105,6 @@ This function must be modified to be able to store `fusen::inflate()` parameters
 #### Issues
 Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 
-#### Work remaining to be done:
-
-Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
-⏳ Time needed : 1h
-
 ### ✅ Step 2 
 
 Within a call to `fusen::inflate()` there is a call to `fusen::df_to_config()`. We want the parameters of the `fusen::inflate()` call to be used by `fusen::df_to_config()` in order to write them in `config_fusen.yml`
@@ -118,11 +113,6 @@ Within a call to `fusen::inflate()` there is a call to `fusen::df_to_config()`. 
 Issue [#196](https://github.com/ThinkR-open/fusen/issues/196)
 
 Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
-
-#### Work remaining to be done:
-
-Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
-⏳ Time needed : 1h
 
 ### ✅ Step 3
 
@@ -133,16 +123,24 @@ The function `read_inflate_params()` is created.
 #### Issues
 Issue [#198](https://github.com/ThinkR-open/fusen/issues/198)
 
-#### Work remaining to be done:
-
-Validation of PR #199 by @statnmap : https://github.com/ThinkR-open/fusen/pull/199
-⏳ Time needed : 1h
-
-
 ### 🟣 Step 4
 
+We need to able to list which flat files can be used in `inflate_all()` and those which can't and tell why.
+
+#### Issues
+Issue [#202](https://github.com/ThinkR-open/fusen/issues/202)
+
+Associated PR : https://github.com/ThinkR-open/fusen/pull/203
+
+#### Work remaining to be done:
+
+Reviewing the PR with @statnmap
+⏳ Time needed : 0.5 day
+
+### 🟣 Step 5
+
 Inflate all the flat files listed in `config_fusen.yaml` and for which inflate-related parameters were specified.
-We need to use the function `read_inflate_params()`
+We need to use the functions `read_inflate_params()` and  `pre_inflate_all_diagnosis(....)`
 
 #### Issues
 Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
@@ -150,44 +148,14 @@ Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 #### Work remaining to be done:
 
 100% of the issue #96.
-⏳ Time needed : 1.5 days
-
-### 🟣 Step 5
-
-The user should be able to choose what should be done for flat files for which inflate parameters were not stored in `config_fusen.yml`.
-This use case is these of a user already having a package created with {fusen}, an existing `config_fusen.yml`, having installed the new version of {fusen} and wanting to inflate all its flat files.
-
-We want to add an option `default_parameters_if_missing` to the function `inflate_all()`.
-
-#### Issues
-
-A dedicated issue should be created.
-
-__**[feat] As a fusen user, I want to be able to be able to inflate a flat file with inflate_all(), even if no inflate-related parameters are specified for this file in config_fusen.yml**__
-
-`inflate_all(config_fusen_yaml = ...., default_parameters_if_missing = c("yes", "no", "ask"))`
-
-- `default_parameters_if_missing = "yes"` : if a flat file has no inflate parameters, it is inflated with `inflate()` default parameters
-- `default_parameters_if_missing = "no"` : if a flat file has no inflate parameters, it is ignored and the user is warned
-- `default_parameters_if_missing = "ask"` : for each flat file with no inflate parameters, there is a prompt asking the user what must be done
-
-Tests 
-
-- start from a clean package created with {fusen}
- + create 2 flat files in a dev/ folder
- + used a predefined config_fusen.yml which looks like `system.file("inflate_all/config_fusen_with_inflate_parameters.yaml", package = "fusen")`. i.e in this file we have inflate parameters for one file and nothing for the other
-  + if default_parameters_if_missing = "yes", after `inflate_all()` we must find the functions of all the flat files in config_fusen.yml, R/, tests/ and man/, with default values for inflate() for the flat file which was not listed in config_fusen.yml
-  + if default_parameters = "no", after `inflate_all()` we must find the functions of only the flat file for which inflate parameters where stated in config_fusen.yml, R/, tests/ and man/
-  + if default_parameters = "ask" -> not sure how to test that, except if we are in interactive mode ?
-
-#### Work remaining to be done:
-
-- Creating the issue.
-
-- Completing the issue.
-
 ⏳ Time needed : 1 day
 
+
+### 🟣 Minor Bugs
+
+- Ticket: `df_to_config()` ne devrait pas pouvoir mettre des paramètres de inflate si le fichier s'appelle "keep" parce que l'objectif de "keep" est de stocker des fichiers créés sans 'inflate()'
+- On ne va pas avoir besoin de `pkg=`, mais on verra plus tard
+⏳ Time needed : 0.5 day
 
 🔴 Closed issues:
 
