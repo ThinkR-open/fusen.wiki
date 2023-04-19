@@ -153,8 +153,9 @@ Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
 ### 🟣 Minor Bugs
 
-- Ticket: `df_to_config()` ne devrait pas pouvoir mettre des paramètres de inflate si le fichier s'appelle "keep" parce que l'objectif de "keep" est de stocker des fichiers créés sans 'inflate()'
-- On ne va pas avoir besoin de `pkg=`, mais on verra plus tard
+- `df_to_config()` should not be able to put inflate parameters under a "keep" file because the "keep" purpose is to store files created without inflate()
+- We don't need "pkg =" in the inflate parameters 
+
 ⏳ Time needed : 0.5 day
 
 🔴 Closed issues:
