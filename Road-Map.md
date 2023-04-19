@@ -94,7 +94,7 @@ Pre-requisite for this feature : having inflated each flat file individually, he
 
 See how to deal with this step in the future, to remove this pre-requisite
 
-### 🟣 Step 1
+### ✅ Step 1
 
 Modify `config_fusen.yml` to be able to store `fusen::inflate()` parameters
 
@@ -110,7 +110,7 @@ Issue [#194](https://github.com/ThinkR-open/fusen/issues/194)
 Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
 ⏳ Time needed : 1h
 
-### 🟣 Step 2 
+### ✅ Step 2 
 
 Within a call to `fusen::inflate()` there is a call to `fusen::df_to_config()`. We want the parameters of the `fusen::inflate()` call to be used by `fusen::df_to_config()` in order to write them in `config_fusen.yml`
 
@@ -124,7 +124,7 @@ Related issue [#190](https://github.com/ThinkR-open/fusen/issues/190)
 Validation of PR #195 by @statnmap : https://github.com/ThinkR-open/fusen/pull/195.
 ⏳ Time needed : 1h
 
-### 🟣 Step 3
+### ✅ Step 3
 
 We need to be able to read the inflate parameters in the `config_fusen.yml` in order to inflate all the "active" flat files listed in this config file.
 
