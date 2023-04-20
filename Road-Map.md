@@ -123,19 +123,12 @@ The function `read_inflate_params()` is created.
 #### Issues
 Issue [#198](https://github.com/ThinkR-open/fusen/issues/198)
 
-### 🟣 Step 4
+### ✅ Step 4
 
 We need to able to list which flat files can be used in `inflate_all()` and those which can't and tell why.
 
 #### Issues
 Issue [#202](https://github.com/ThinkR-open/fusen/issues/202)
-
-Associated PR : https://github.com/ThinkR-open/fusen/pull/203
-
-#### Work remaining to be done:
-
-Reviewing the PR with @statnmap
-⏳ Time needed : 0.5 day
 
 ### 🟣 Step 5
 
@@ -145,18 +138,14 @@ We need to use the functions `read_inflate_params()` and  `pre_inflate_all_diagn
 #### Issues
 Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
-#### Work remaining to be done:
-
-100% of the issue #96.
-⏳ Time needed : 1 day
-
+Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
 ### 🟣 Minor Bugs
 
 - `df_to_config()` should not be able to put inflate parameters under a "keep" file because the "keep" purpose is to store files created without inflate()
 - We don't need "pkg =" in the inflate parameters 
 
-⏳ Time needed : 0.5 day
+Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
 🔴 Closed issues:
 
