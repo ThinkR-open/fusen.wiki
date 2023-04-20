@@ -140,7 +140,7 @@ Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
 Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
-### 🟣 Minor Bugs
+### 🟣 Minor Fixes
 
 - `df_to_config()` should not be able to put inflate parameters under a "keep" file because the "keep" purpose is to store files created without inflate()
 - We don't need "pkg =" in the inflate parameters 
