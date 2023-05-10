@@ -6,6 +6,7 @@
 * 🟣 We are on it at the moment
 * 🔴 You decided that we will not realise it
 * ⏸️ You decided it is not mandatory, but nice if we have time
+* 🔜 To be done soon
 
 # v0.5
 
@@ -140,12 +141,15 @@ Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
 Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
-### ✅ Minor Fixes
+#### Work remaining to be done
 
-- `df_to_config()` should not be able to put inflate parameters under a "keep" file because the "keep" purpose is to store files created without inflate()
-- We don't need "pkg =" in the inflate parameters 
+* Solving problems detailed in https://github.com/ThinkR-open/fusen/pull/204
 
-Associated PR : https://github.com/ThinkR-open/fusen/pull/204
+⏳ Estimated Time : 0.5 day
+
+* Writing documentation
+
+⏳ Estimated Time : 0.5 day
 
 🔴 Closed issues:
 
@@ -167,3 +171,27 @@ In this issue, I tried to parse the content of the `inflate` chunk. We changed t
 ## Extra features
 
 See https://github.com/ThinkR-open/fusen/milestone/2
+
+
+## 🔜  CRAN submission
+
+#### Work to be done
+
+* Version upgrade
+* NEWS.md to be updated
+* CRAN-related checks
+
+⏳ Estimated Time : ? days
+
+## 🔜 Blog post writing
+
+#### Work to be done
+
+* Writing
+* Reviewing
+* Publishing
+
+⏳ Estimated Time : 1 day (for writing step)
+
+
+
