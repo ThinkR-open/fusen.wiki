@@ -151,22 +151,6 @@ Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
 ⏳ Estimated Time : 0.5 day
 
-🔴 Closed issues:
-
-https://github.com/ThinkR-open/fusen/issues/192 
-
-In this issue, I tried to parse the content of the `inflate` chunk. We changed the way we want to reach our goal to have an `inflate_all`, but it could still be useful in a transition phase.
-
-
----
-~~- [ ] Detect inflate options in the `inflate` chunk. Make the chunk named `inflate` mandatory~~
-~~- [ ] Allow the inflate option to be listed in the YAML of the flat file~~
-~~- [ ] Make sure it is consistent with the ones in the `dev-inflate` chunk~~
-
-- [ ] Inform if previous {fusen} version inflated is not the same as current: Probably need to re-inflate all files for version <= 0.4.1
-    - [x] Add fusen Version in DESCRIPTION when inflating
-- [ ] Register inflate parameters, so that we can inflate all  
-    + https://github.com/ThinkR-open/fusen/issues/96
 
 ## Extra features
 
