@@ -9,3 +9,5 @@ If these were coming from opened issues, the issue will be "closed as not progra
 # Help build other parts of the package
 
 - Help build the Readme: https://github.com/ThinkR-open/fusen/issues/1
+- Help build NEWS: https://github.com/ThinkR-open/fusen/issues/3
+- Help deal with dataset: https://github.com/ThinkR-open/fusen/issues/4
