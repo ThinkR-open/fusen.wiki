@@ -11,3 +11,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - Help build the Readme: https://github.com/ThinkR-open/fusen/issues/1
 - Help build NEWS: https://github.com/ThinkR-open/fusen/issues/3
 - Help deal with dataset: https://github.com/ThinkR-open/fusen/issues/4
+
+# Help deal with the differences between a classical Rmd/Qmd and what {fusen} does
+
+- Automatically check if examples are working correctly and independently: https://github.com/ThinkR-open/fusen/issues/9
