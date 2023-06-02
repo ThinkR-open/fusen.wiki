@@ -118,6 +118,7 @@ Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
 ## Extra features
 
+- New fusen projects with git should have a complete .gitignore file: https://github.com/ThinkR-open/fusen/issues/171
 See https://github.com/ThinkR-open/fusen/milestone/2
 
 
