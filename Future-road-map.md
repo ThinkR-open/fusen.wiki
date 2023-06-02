@@ -14,6 +14,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
 - Tidy Style and Get rid of extra spaces when working with different OS ?: https://github.com/ThinkR-open/fusen/issues/75
+- Deal with machine not using UTF8 encoding by default: https://github.com/ThinkR-open/fusen/issues/132
 
 # Help build other parts of the package
 
