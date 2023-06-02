@@ -24,6 +24,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Customization
 
+- Define a vignette for developers / or a pre-built vignette ?: https://github.com/ThinkR-open/fusen/issues/141
 - Extending {fusen} with your own template: https://github.com/ThinkR-open/fusen/issues/61
 - Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
 - golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
