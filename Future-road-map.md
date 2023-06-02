@@ -2,6 +2,8 @@ Here is the list of features and bugs opened that may be treated in the future.
 Once the ongoing roadmap is clear, some of these items will be prioritize for the next release.  
 If these were coming from opened issues, the issue will be "closed as not programmed", with a comment like: "This issue is listed in the future roadmap. It will be re-opened when necessary. See: https://github.com/ThinkR-open/fusen/wiki/Future-road-map"
 
+# Remove {parsermd} dependency before it is removed from CRAN
+
 # Simplify `inflate()` calls
 
 - As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
@@ -18,6 +20,15 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - Help build NEWS: https://github.com/ThinkR-open/fusen/issues/3
 - Help deal with dataset: https://github.com/ThinkR-open/fusen/issues/4
 
+# Customization
+
+- Extending {fusen} with your own template: https://github.com/ThinkR-open/fusen/issues/61
+- Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
+
 # Help deal with the differences between a classical Rmd/Qmd and what {fusen} does
 
 - Automatically check if examples are working correctly and independently: https://github.com/ThinkR-open/fusen/issues/9
+
+# Reverse process
+
+- deflate() an existing package to update existing functions: https://github.com/ThinkR-open/fusen/issues/16
