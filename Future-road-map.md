@@ -13,6 +13,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 # Clean files produced by {fusen}
 
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
+- Tidy Style and Get rid of extra spaces when working with different OS ?: https://github.com/ThinkR-open/fusen/issues/75
 
 # Help build other parts of the package
 
@@ -24,6 +25,8 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 - Extending {fusen} with your own template: https://github.com/ThinkR-open/fusen/issues/61
 - Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
+- golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
+- Allow combination of flat templates in a unique vignette ?: https://github.com/ThinkR-open/fusen/issues/111
 
 # Help deal with the differences between a classical Rmd/Qmd and what {fusen} does
 
