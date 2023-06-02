@@ -1,6 +1,11 @@
 Here is the list of features and bugs opened that may be treated in the future.  
-Once the ongoing roadmap is clear, some of these items will be prioritize for the next release
+Once the ongoing roadmap is clear, some of these items will be prioritize for the next release.  
+If these were coming from opened issues, the issue will be "closed as not programmed", with a comment like: "This issue is listed in the future roadmap. It will be re-opened when necessary."
 
 # Clean files produced by {fusen}
 
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
+
+# Help build other parts of the package
+
+- Help build the Readme: https://github.com/ThinkR-open/fusen/issues/1
