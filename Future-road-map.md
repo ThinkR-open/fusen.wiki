@@ -16,9 +16,11 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 - ⚠️ May be mandatory
 
-# Bugs
+# 🍌 Bugs / doc
 
 - 🟢 add {fusen} chunk addin doesn't work when Rmd is in "new window" (floating Rstudio windows): https://github.com/ThinkR-open/fusen/issues/168
+- 🟢 dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
+- 🟠 feat: As a GolemDev, I would like 0-dev_history to not be added: https://github.com/ThinkR-open/fusen/issues/187
 
 # Simplify `inflate()` calls
 
@@ -58,4 +60,6 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Other combinations of tools
 
+- 🍌🟢 I'd like some qmd flat files instead of Rmd: https://github.com/ThinkR-open/fusen/issues/175
+- 🟢 I'd like functions of {checkhelper} to be listed in the "0-dev_history": https://github.com/ThinkR-open/fusen/issues/185
 - 🟠 Show how to combine with {roxytest}: https://github.com/ThinkR-open/fusen/issues/163
