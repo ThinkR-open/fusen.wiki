@@ -21,12 +21,13 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - 🟢 add {fusen} chunk addin doesn't work when Rmd is in "new window" (floating Rstudio windows): https://github.com/ThinkR-open/fusen/issues/168
 - 🟢 dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
 - 🟠 feat: As a GolemDev, I would like 0-dev_history to not be added: https://github.com/ThinkR-open/fusen/issues/187
+- 🟢 [fix] : As user, I want to be able to use "{" and "}" in fusen::inflate() vignette_name: https://github.com/ThinkR-open/fusen/issues/200
 
 # Simplify `inflate()` calls
 
-- As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
+- 🟢 As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
 - Make fusen::inflate() self-aware: https://github.com/ThinkR-open/fusen/issues/14
-
+- 🟠 As dev, I get all information of my flat files in a text config file: https://github.com/ThinkR-open/fusen/issues/190
 
 # 🍌 Clean files produced by {fusen}
 
@@ -49,6 +50,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
 - golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
 - Allow combination of flat templates in a unique vignette ?: https://github.com/ThinkR-open/fusen/issues/111
+- 🟠⏸️ As dev, I can have a visual representation of the structure of my package: https://github.com/ThinkR-open/fusen/issues/189
 
 # Help deal with the differences between a classical Rmd/Qmd and what {fusen} does
 
