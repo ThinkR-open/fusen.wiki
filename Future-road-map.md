@@ -2,6 +2,12 @@ Here is the list of features and bugs opened that may be treated in the future.
 Once the ongoing roadmap is clear, some of these items will be prioritize for the next release.  
 If these were coming from opened issues, the issue will be "closed as not programmed", with a comment like: "This issue is listed in the future roadmap. It will be re-opened when necessary. See: https://github.com/ThinkR-open/fusen/wiki/Future-road-map"
 
+# Simplify `inflate()` calls
+
+- As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
+- Make fusen::inflate() self-aware: https://github.com/ThinkR-open/fusen/issues/14
+
+
 # Clean files produced by {fusen}
 
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
