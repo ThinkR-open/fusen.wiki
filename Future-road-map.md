@@ -9,10 +9,12 @@ If these were coming from opened issues, the issue will be "closed as not progra
 * 🟠 The issue is quite clear and has almost all information
 * 🔴 The issue is not clear enough
 * ⏸️ We keep it in case we have time or someone wants to help, but we probably won't address it
-* ⚠️ We faced a problem, and took more time than estimated
+* ⚠️ We faced a problem to be addressed
 * ⏳ Number of days estimated for a section
 
 # Remove {parsermd} dependency before it is removed from CRAN
+
+- ⚠️ May be mandatory
 
 # Simplify `inflate()` calls
 
