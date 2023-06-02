@@ -2,6 +2,16 @@ Here is the list of features and bugs opened that may be treated in the future.
 Once the ongoing roadmap is clear, some of these items will be prioritize for the next release.  
 If these were coming from opened issues, the issue will be "closed as not programmed", with a comment like: "This issue is listed in the future roadmap. It will be re-opened when necessary. See: https://github.com/ThinkR-open/fusen/wiki/Future-road-map"
 
+# Emoji Legend
+
+* 🍌 Probably features that will be approved for next road map
+* 🟢 The issue has all information needed to be treated
+* 🟠 The issue is quite clear and has almost all information
+* 🔴 The issue is not clear enough
+* ⏸️ We keep it in case we have time or someone wants to help, but we probably won't address it
+* ⚠️ We faced a problem, and took more time than estimated
+* ⏳ Number of days estimated for a section
+
 # Remove {parsermd} dependency before it is removed from CRAN
 
 # Simplify `inflate()` calls
@@ -10,7 +20,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - Make fusen::inflate() self-aware: https://github.com/ThinkR-open/fusen/issues/14
 
 
-# Clean files produced by {fusen}
+# 🍌 Clean files produced by {fusen}
 
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
 - Tidy Style and Get rid of extra spaces when working with different OS ?: https://github.com/ThinkR-open/fusen/issues/75
@@ -24,7 +34,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Customization
 
-- Define a vignette for developers / or a pre-built vignette ?: https://github.com/ThinkR-open/fusen/issues/141
+- 🟢 Define a vignette for developers / or a pre-built vignette ?: https://github.com/ThinkR-open/fusen/issues/141
 - Extending {fusen} with your own template: https://github.com/ThinkR-open/fusen/issues/61
 - Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
 - golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
