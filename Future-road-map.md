@@ -27,6 +27,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
 - Tidy Style and Get rid of extra spaces when working with different OS ?: https://github.com/ThinkR-open/fusen/issues/75
 - Deal with machine not using UTF8 encoding by default: https://github.com/ThinkR-open/fusen/issues/132
+- 🟠 feat: Explain how to use the flat file with internal functions: https://github.com/ThinkR-open/fusen/issues/158
 
 # Help build other parts of the package
 
@@ -49,3 +50,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 # Reverse process
 
 - deflate() an existing package to update existing functions: https://github.com/ThinkR-open/fusen/issues/16
+
+# Other combinations of tools
+
+- 🟠 Show how to combine with {roxytest}: https://github.com/ThinkR-open/fusen/issues/163
