@@ -14,6 +14,8 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Remove {parsermd} dependency before it is removed from CRAN
 
+> See "dev/dev_history_parse.Rmd"
+
 - ⚠️ May be mandatory
 
 # 🍌 Bugs / doc
@@ -30,6 +32,8 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - 🟠 As dev, I get all information of my flat files in a text config file: https://github.com/ThinkR-open/fusen/issues/190
 
 # 🍌 Clean files produced by {fusen}
+
+> See "dev/flat_clean_fusen_files.Rmd"
 
 - Clean comments in the vignette: https://github.com/ThinkR-open/fusen/issues/128
 - Tidy Style and Get rid of extra spaces when working with different OS ?: https://github.com/ThinkR-open/fusen/issues/75
