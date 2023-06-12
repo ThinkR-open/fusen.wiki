@@ -25,6 +25,48 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - 🟠 feat: As a GolemDev, I would like 0-dev_history to not be added: https://github.com/ThinkR-open/fusen/issues/187
 - 🟢 [fix] : As user, I want to be able to use "{" and "}" in fusen::inflate() vignette_name: https://github.com/ThinkR-open/fusen/issues/200
 
+# 🍌 Clean the project
+
+*As a dev, I'd like to know if there are files in my R, tests, vignettes directories, that are not linked to any flat files, and were not defined by the developers to be kept ("keep" field in "config_fusen.yml")* => `check_not_registered_files()`
+*As a dev, I'd like a function to delete all files listed by previous function.*
+
+=> See `clean_obsolete_files()` issue [#24](https://github.com/ThinkR-open/fusen/issues/24)
+
+- [ ] verify if flat files still exist
+- [ ] verify if all listed files still exist
+- [ ] lists all files that will be cleaned and ask
+- [ ] recommend to commit before clean
+- [ ] cleans all files listed after yes
+- [ ] Add a tool to detect duplicates in "R/" directory. See comment below
+
+=> There is no need to verify if functions are still there or not, because everything happens at the scale of the filename
+
+- [ ] Detect duplicate function names in R files however, just in case. `detect_duplicated_functions()`
+
+
+# 🍌 Clean package during `inflate()` function:
+
+*As a dev, I would like `inflate()` to delete previous R, test or vignettes files if they are not produced anymore by the flat file. For instance, in case I change the name of a main function or I delete one of them, or I decide I do not want to output a vignette.*
+
+- [x] updates the part dedicated to the corresponding flat file with all files created. 
+
+- [ ] List filenames (from this specific flat file) that are removed during this update, verify if they still exists
+- [ ] Inflate proposes to delete the obsolete files detected
+- [ ] Store inflate options in the flat file header so that if I run directly `fusen::inflate()` in the console, it is correctly inflated
+
+- [ ] Inflate_all() could also run the complete clean ? Maybe not now. Wait for the functions to be extensively tested
+
+# 🍌 Allow to deprecate a flat_file:
+
+=> `deprecate_flat_file()`
+
+- [ ] Move it to "dev/dev_history/flat_..."
+- [ ] Change the path of this file in the config file
+- [ ] Change status in the config file to "deprecated"
+- [ ] Clean the "do not edit by hand" => "Originally created from dev/dev_history/flat_..."
+- [ ] Add "do not edit by hand" and "do not inflate" in the flat file, and comment the complete "inflate" chunk.
+
+
 # Simplify `inflate()` calls
 
 - 🟢 As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
