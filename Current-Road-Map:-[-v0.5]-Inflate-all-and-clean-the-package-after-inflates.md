@@ -95,21 +95,21 @@ We need to able to list which flat files can be used in `inflate_all()` and thos
 #### Issues
 Issue [#202](https://github.com/ThinkR-open/fusen/issues/202)
 
-### 🟣 Step 5
+### ✅ Step 5
 
 Inflate all the flat files listed in `config_fusen.yaml` and for which inflate-related parameters were specified.
 We need to use the functions `read_inflate_params()` and  `pre_inflate_all_diagnosis(....)`
 
-#### Issues
+#### ✅ Issues
 Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
 Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
-#### Work remaining to be done
+#### 🟣 Work remaining to be done
 
 * Solving problems detailed in https://github.com/ThinkR-open/fusen/pull/204
 
-⏳ Estimated Time : 0.5 day
+⏳ Estimated Time : 1 day
 
 * Writing documentation
 
