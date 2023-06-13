@@ -22,7 +22,6 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 - 🟢 add {fusen} chunk addin doesn't work when Rmd is in "new window" (floating Rstudio windows): https://github.com/ThinkR-open/fusen/issues/168
 - 🟢 dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
-- 🟠 feat: As a GolemDev, I would like 0-dev_history to not be added: https://github.com/ThinkR-open/fusen/issues/187
 - 🟢 [fix] : As user, I want to be able to use "{" and "}" in fusen::inflate() vignette_name: https://github.com/ThinkR-open/fusen/issues/200
 
 # 🍌 Clean the project
