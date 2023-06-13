@@ -119,7 +119,9 @@ Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 ## 🟣 Extra features
 
 - [x] New fusen projects with git should have a complete .gitignore file: https://github.com/ThinkR-open/fusen/issues/171
-- [ ] Remove spaces in the function name with the RStudio Addin 'Add fusen chunks': https://github.com/ThinkR-open/fusen/issues/164
+- [🟣] Remove spaces in the function name with the RStudio Addin 'Add fusen chunks': https://github.com/ThinkR-open/fusen/issues/164
+    - With As a GolemDev, I would like 0-dev_history to not be added: https://github.com/ThinkR-open/fusen/issues/187
+    - With Prevent user from using bad function names: https://github.com/ThinkR-open/fusen/issues/172
 See https://github.com/ThinkR-open/fusen/milestone/2
 
 
