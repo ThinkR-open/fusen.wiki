@@ -118,7 +118,8 @@ Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
 ## 🟣 Extra features
 
-- New fusen projects with git should have a complete .gitignore file: https://github.com/ThinkR-open/fusen/issues/171
+- [x] New fusen projects with git should have a complete .gitignore file: https://github.com/ThinkR-open/fusen/issues/171
+- [ ] Remove spaces in the function name with the RStudio Addin 'Add fusen chunks': https://github.com/ThinkR-open/fusen/issues/164
 See https://github.com/ThinkR-open/fusen/milestone/2
 
 
