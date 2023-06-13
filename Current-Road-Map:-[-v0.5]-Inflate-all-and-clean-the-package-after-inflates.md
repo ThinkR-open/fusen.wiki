@@ -48,7 +48,7 @@ dont_clean:
 - [x] Allow some "keep" files, not created with the fusen process
 - [x] Allow to register everything before starting the cleaning process, assuming all files are legitimate:
 
-## 🟣 Inflate all
+## ✅ Inflate all
 
 The issues needed to reach this goal are gathered in a dedicated milestone :
 https://github.com/ThinkR-open/fusen/milestone/3
@@ -105,7 +105,7 @@ Issue [#96](https://github.com/ThinkR-open/fusen/issues/96)
 
 Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 
-#### 🟣 Work remaining to be done
+#### ✅ Work remaining to be done
 
 * Solving problems detailed in https://github.com/ThinkR-open/fusen/pull/204
 
@@ -116,7 +116,7 @@ Associated PR : https://github.com/ThinkR-open/fusen/pull/204
 ⏳ Estimated Time : 0.5 day
 
 
-## Extra features
+## 🟣 Extra features
 
 - New fusen projects with git should have a complete .gitignore file: https://github.com/ThinkR-open/fusen/issues/171
 See https://github.com/ThinkR-open/fusen/milestone/2
@@ -132,7 +132,7 @@ See https://github.com/ThinkR-open/fusen/milestone/2
 
 ⏳ Estimated Time : ? days
 
-## 🔜 Blog post writing
+## 🟣 Blog post writing
 
 #### Work to be done
 
