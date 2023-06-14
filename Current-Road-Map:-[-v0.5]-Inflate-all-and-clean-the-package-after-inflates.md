@@ -123,11 +123,11 @@ Associated PR : https://github.com/ThinkR-open/fusen/pull/204
     - With As a GolemDev, I would like 0-dev_history to not be added: https://github.com/ThinkR-open/fusen/issues/187
     - With Prevent user from using bad function names: https://github.com/ThinkR-open/fusen/issues/172
 
-## 🟣 Detect unregistered files
+## ✅ Detect unregistered files
 First part of Clean obsolete files in R, tests or vignettes : https://github.com/ThinkR-open/fusen/issues/24 
 
 
-See also https://github.com/ThinkR-open/fusen/milestone/2
+✅ See also https://github.com/ThinkR-open/fusen/milestone/2
 
 
 ## 🔜  CRAN submission
