@@ -1,4 +1,4 @@
 - {fusen} is partially built using {fusen}: https://github.com/ThinkR-open/fusen
     - For instance, with this flat files: https://github.com/ThinkR-open/fusen/blob/main/dev/flat_create_flat.Rmd, https://github.com/ThinkR-open/fusen/blob/main/dev/flat_init_share_on_github.Rmd 
-- The demo {fusen.github.0.4.1.9000} is built using {fusen}: https://github.com/statnmap/fusen.github.0.4.1.9000
+- The demo {fusen.github.0.5.0.9006} is built using {fusen}: https://github.com/statnmap/fusen.github.0.5.0.9006/
 - This older {squirrels.fusen} demo too: https://github.com/statnmap/squirrels.fusen
