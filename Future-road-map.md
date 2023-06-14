@@ -37,6 +37,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - [ ] recommend to commit before clean
 - [ ] cleans all files listed after yes
 - [ ] Add a tool to detect duplicates in "R/" directory. See comment below
+- [ ] Verify that all files listed in config_file still exist
 
 => There is no need to verify if functions are still there or not, because everything happens at the scale of the filename
 
