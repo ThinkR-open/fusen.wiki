@@ -24,6 +24,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - 🟢 dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
 - 🟢 [fix] : As user, I want to be able to use "{" and "}" in fusen::inflate() vignette_name: https://github.com/ThinkR-open/fusen/issues/200
 - [feat] : Add a `fusen::use_contributing()` function to create a CONTRIBUTING file explaining how to contribute with {fusen} made packages.
+    + USe the one of {fusen} as example (to combine to the usethis one I guess): https://github.com/ThinkR-open/fusen/blob/main/CONTRIBUTING.md
 
 # 🍌 Clean the project
 
