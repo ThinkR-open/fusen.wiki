@@ -99,6 +99,14 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
 - Allow combination of flat templates in a unique vignette ?: https://github.com/ThinkR-open/fusen/issues/111
 - 🟠⏸️ As dev, I can have a visual representation of the structure of my package: https://github.com/ThinkR-open/fusen/issues/189
+- Simplify the use of `fill_description()` with `field` parameter being the option rather than the rule
+<details>
+ <summary>More info for `fill_description()`:</summary>
+ - Add parameters `title`, `description`, `maintainer` 
+ - Show them by default in the flat template, instead of `fields`
+ - Keep `fields` and show example o use for multiple users
+ - Fill `fields` internally to account for `title`, `description`, `maintainer` 
+</details>
 
 # Help deal with the differences between a classical Rmd/Qmd and what {fusen} does
 
