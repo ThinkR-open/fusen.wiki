@@ -130,7 +130,7 @@ First part of Clean obsolete files in R, tests or vignettes : https://github.com
 ✅ See also https://github.com/ThinkR-open/fusen/milestone/2
 
 
-## 🟣 CRAN submission
+## ✅ CRAN submission
 
 #### Work to be done
 
@@ -140,7 +140,7 @@ First part of Clean obsolete files in R, tests or vignettes : https://github.com
 
 ⏳ Estimated Time : ? days
 
-## 🟣 Blog post writing
+## ✅ Blog post writing
 
 #### Work to be done
 
