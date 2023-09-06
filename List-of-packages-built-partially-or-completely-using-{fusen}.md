@@ -1,3 +1,5 @@
+- {maldipickr} by [@cpauvert](https://github.com/cpauvert): https://github.com/clavelLab/maldipickr
+- {rix} by [@b-rodrigues](https://github.com/b-rodrigues): https://github.com/b-rodrigues/rix
 - {fusen} is partially built using {fusen}: https://github.com/ThinkR-open/fusen
     - For instance, with this flat files: https://github.com/ThinkR-open/fusen/blob/main/dev/flat_create_flat.Rmd, https://github.com/ThinkR-open/fusen/blob/main/dev/flat_init_share_on_github.Rmd 
 - The demo {fusen.github.0.5.0.9006} is built using {fusen}: https://github.com/statnmap/fusen.github.0.5.0.9006/
