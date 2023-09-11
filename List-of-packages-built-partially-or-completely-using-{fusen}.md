@@ -1,4 +1,4 @@
-- ([mixpanelutils](https://github.com/L-Groeninger/mixpanelutils)) by [L-Groeninger](https://github.com/L-Groeninger). Wrote also in a [blog post](https://lukas-r.blog/posts/2023-09-03-wrapping-the-mixpanel-api/) about it:)
+- {[mixpanelutils](https://github.com/L-Groeninger/mixpanelutils)} by [L-Groeninger](https://github.com/L-Groeninger). Wrote also in a [blog post](https://lukas-r.blog/posts/2023-09-03-wrapping-the-mixpanel-api/) about it:)
 - {maldipickr} by [@cpauvert](https://github.com/cpauvert): https://github.com/clavelLab/maldipickr
 - {rix} by [@b-rodrigues](https://github.com/b-rodrigues): https://github.com/b-rodrigues/rix
 - {fusen} is partially built using {fusen}: https://github.com/ThinkR-open/fusen
