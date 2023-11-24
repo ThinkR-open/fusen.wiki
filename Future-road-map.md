@@ -12,11 +12,6 @@ If these were coming from opened issues, the issue will be "closed as not progra
 * ⚠️ We faced a problem to be addressed
 * ⏳ Number of days estimated for a section
 
-# Remove {parsermd} dependency before it is removed from CRAN
-
-> See "dev/dev_history_parse.Rmd"
-
-- ⚠️ May be mandatory
 
 # 🍌 Bugs / doc
 
