@@ -13,7 +13,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 * ⏳ Number of days estimated for a section
 
 
-# 🍌 Bugs / doc
+# Bugs / doc
 
 - 🟢 add {fusen} chunk addin doesn't work when Rmd is in "new window" (floating Rstudio windows): https://github.com/ThinkR-open/fusen/issues/168
 - 🟢 dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
@@ -21,12 +21,12 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - [feat] : Add a `fusen::use_contributing()` function to create a CONTRIBUTING file explaining how to contribute with {fusen} made packages.
     + USe the one of {fusen} as example (to combine to the usethis one I guess): https://github.com/ThinkR-open/fusen/blob/main/CONTRIBUTING.md
 
-# 🍌 Clean the project
+# Clean the project
 
 - [ ] Add a tool to detect duplicates functions in "R/" directory. 
 - [ ] Detect duplicate function names in R files however, just in case. `detect_duplicated_functions()`
 
-# 🍌 Clean package during `inflate()` function:
+# Clean package during `inflate()` function:
 
 *As a dev, I would like to run `inflate()` without parameters in the console* 
 - [ ] Store inflate options in the flat file header so that if I run directly `fusen::inflate()` in the console, it is correctly inflated
