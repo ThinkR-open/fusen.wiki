@@ -29,12 +29,18 @@
 - [x] List filenames (from this specific flat file) that are removed during this update, verify if they still exists
 - [x] Inflate proposes to delete the obsolete files detected
 
-# 🍌 Allow to deprecate a flat_file:
+# :white_check_mark:  Allow to deprecate a flat_file:
 
 => `deprecate_flat_file()`
 
-- [ ] Move it to "dev/flat_history/flat_..."
-- [ ] Change the path of this file in the config file
-- [ ] Change status in the config file to "deprecated"
-- [ ] Clean the "do not edit by hand" => "Originally created from dev/dev_history/flat_..."
-- [ ] Add "do not edit by hand" and "do not inflate" in the flat file, and comment the complete "inflate" chunk.
+- [x] Move it to "dev/flat_history/flat_..."
+- [x] Change the path of this file in the config file
+- [x] Change status in the config file to "deprecated"
+- [x] Clean the "do not edit by hand" => "Originally created from dev/dev_history/flat_..."
+- [x] Add "do not edit by hand" and "do not inflate" in the flat file, and comment the complete "inflate" chunk.
+
+# :white_check_mark: Allow to rename a flat file properly
+
+- [x] Change the path of this file in the config file
+- [x] Change names in the flat file itself
+- [x] Change names in the inflated files
