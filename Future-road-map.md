@@ -1,6 +1,7 @@
 Here is the list of features and bugs opened that may be treated in the future.  
 Once the ongoing roadmap is clear, some of these items will be prioritize for the next release.  
-If these were coming from opened issues, the issue will be "closed as not programmed", with a comment like: "This issue is listed in the future roadmap. It will be re-opened when necessary. See: https://github.com/ThinkR-open/fusen/wiki/Future-road-map"
+
+If these were coming from opened issues, the issue will be "closed as not programmed" with a tag [`see wiki for planification`](https://github.com/ThinkR-open/fusen/issues?q=label%3A%22see+wiki+for+planification%22+is%3Aclosed), with a comment like: `"This issue is listed in the future roadmap. It will be re-opened when necessary. See: https://github.com/ThinkR-open/fusen/wiki/Future-road-map"`
 
 # Emoji Legend
 
