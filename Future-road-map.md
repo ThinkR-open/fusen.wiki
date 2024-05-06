@@ -6,7 +6,7 @@ If these were coming from opened issues, the issue will be "closed as not progra
 # Emoji Legend
 
 * 🍌 Probably features that will be approved for next road map
-* 🟢 The issue has all information needed to be treated
+* 🆗 The issue has all information needed to be treated
 * 🟠 The issue is quite clear and has almost all information
 * 🔴 The issue is not clear enough
 * ⏸️ We keep it in case we have time or someone wants to help, but we probably won't address it
@@ -16,9 +16,8 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Bugs / doc
 
-- 🟢 add {fusen} chunk addin doesn't work when Rmd is in "new window" (floating Rstudio windows): https://github.com/ThinkR-open/fusen/issues/168
-- 🟢 dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
-- 🟢 [fix] : As user, I want to be able to use "{" and "}" in fusen::inflate() vignette_name: https://github.com/ThinkR-open/fusen/issues/200
+- 🆗 add {fusen} chunk addin doesn't work when Rmd is in "new window" (floating Rstudio windows): https://github.com/ThinkR-open/fusen/issues/168
+- 🆗 [fix] : As user, I want to be able to use "{" and "}" in fusen::inflate() vignette_name: https://github.com/ThinkR-open/fusen/issues/200
 - [feat] : Add a `fusen::use_contributing()` function to create a CONTRIBUTING file explaining how to contribute with {fusen} made packages.
     + USe the one of {fusen} as example (to combine to the usethis one I guess): https://github.com/ThinkR-open/fusen/blob/main/CONTRIBUTING.md
 
@@ -85,6 +84,6 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Other combinations of tools
 
-- 🍌🟢 I'd like some qmd flat files instead of Rmd: https://github.com/ThinkR-open/fusen/issues/175
-- 🟢 I'd like functions of {checkhelper} to be listed in the "0-dev_history": https://github.com/ThinkR-open/fusen/issues/185
+- 🍌🆗 I'd like some qmd flat files instead of Rmd: https://github.com/ThinkR-open/fusen/issues/175
+- 🆗 I'd like functions of {checkhelper} to be listed in the "0-dev_history": https://github.com/ThinkR-open/fusen/issues/185
 - 🟠 Show how to combine with {roxytest}: https://github.com/ThinkR-open/fusen/issues/163
