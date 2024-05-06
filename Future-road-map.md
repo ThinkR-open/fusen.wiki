@@ -35,9 +35,9 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Simplify `inflate()` calls
 
-- 🟢 As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
+- 🆗 As dev, I want that the yaml header of a flat file contains the arguments of the inflate() call: https://github.com/ThinkR-open/fusen/issues/191
 - Make fusen::inflate() self-aware: https://github.com/ThinkR-open/fusen/issues/14
-- 🟠 As dev, I get all information of my flat files in a text config file: https://github.com/ThinkR-open/fusen/issues/190
+- ⏸️ As dev, I get all information of my flat files in a text config file: https://github.com/ThinkR-open/fusen/issues/190
 
 # 🍌 Clean files produced by {fusen}
 
@@ -56,8 +56,8 @@ If these were coming from opened issues, the issue will be "closed as not progra
 
 # Customization
 
-- 🟢 Define a vignette for developers / or a pre-built vignette ?: https://github.com/ThinkR-open/fusen/issues/141
-- 🟢 Add a parameter in add_flat_template() to specify the name of the vignette: https://github.com/ThinkR-open/fusen/issues/165
+- 🆗 Define a vignette for developers / or a pre-built vignette ?: https://github.com/ThinkR-open/fusen/issues/141
+- 🆗 Add a parameter in add_flat_template() to specify the name of the vignette: https://github.com/ThinkR-open/fusen/issues/165
 - Extending {fusen} with your own template: https://github.com/ThinkR-open/fusen/issues/61
 - Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
 - golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
