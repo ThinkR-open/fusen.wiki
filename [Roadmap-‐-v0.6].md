@@ -1,10 +1,10 @@
-# :white_check_mark: Remove {parsermd} dependency before it is removed from CRAN
+# ✅ Remove {parsermd} dependency before it is removed from CRAN
 
 > See "dev/dev_history_parse.Rmd"
 
 - ⚠️ May be mandatory
 
-# :white_check_mark: Clean the project
+# ✅ Clean the project
 
 *As a dev, I'd like to know if there are files in my R, tests, vignettes directories, that are not linked to any flat files, and were not defined by the developers to be kept ("keep" field in "config_fusen.yml")* => `check_not_registered_files()`
 *As a dev, I'd like a function to delete all files listed by previous function.*
@@ -20,7 +20,7 @@
 
 => There is no need to verify if functions are still there or not, because everything happens at the scale of the filename
 
-# :white_check_mark:  Clean package during `inflate()` function:
+# ✅ Clean package during `inflate()` function:
 
 *As a dev, I would like `inflate()` to delete previous R, test or vignettes files if they are not produced anymore by the flat file. For instance, in case I change the name of a main function or I delete one of them, or I decide I do not want to output a vignette.*
 
@@ -29,7 +29,7 @@
 - [x] List filenames (from this specific flat file) that are removed during this update, verify if they still exists
 - [x] Inflate proposes to delete the obsolete files detected
 
-# :white_check_mark:  Allow to deprecate a flat_file:
+# ✅  Allow to deprecate a flat_file:
 
 => `deprecate_flat_file()`
 
@@ -39,8 +39,12 @@
 - [x] Clean the "do not edit by hand" => "Originally created from dev/dev_history/flat_..."
 - [x] Add "do not edit by hand" and "do not inflate" in the flat file, and comment the complete "inflate" chunk.
 
-# :white_check_mark: Allow to rename a flat file properly
+# ✅ Allow to rename a flat file properly
 
 - [x] Change the path of this file in the config file
 - [x] Change names in the flat file itself
 - [x] Change names in the inflated files
+
+# Others
+
+- [x] dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
