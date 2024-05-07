@@ -64,7 +64,6 @@ If these were coming from opened issues, the issue will be "closed as not progra
 - Use options("usethis.full_name") for the author field in Rmd: https://github.com/ThinkR-open/fusen/issues/51
 - golem hooks & template: https://github.com/ThinkR-open/fusen/issues/85
 - Allow combination of flat templates in a unique vignette ?: https://github.com/ThinkR-open/fusen/issues/111
-- 🟠⏸️ As dev, I can have a visual representation of the structure of my package: https://github.com/ThinkR-open/fusen/issues/189
 - Simplify the use of `fill_description()` with `field` parameter being the option rather than the rule
 <details>
  <summary>More info for `fill_description()`:</summary>
