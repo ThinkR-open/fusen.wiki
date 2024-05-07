@@ -45,6 +45,10 @@
 - [x] Change names in the flat file itself
 - [x] Change names in the inflated files
 
+# ✅ visual representation of the structure of my package
+
+- [x] As dev, I can have a visual representation of the structure of my package: https://github.com/ThinkR-open/fusen/issues/189
+
 # Others
 
 - [x] dontrun{} integration is not fully clean: https://github.com/ThinkR-open/fusen/issues/183
